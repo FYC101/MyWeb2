@@ -1,0 +1,565 @@
+
+:root {
+    --primary: #4CAF50;
+    --primary-dark: #388E3C;
+    --secondary: #FFC107;
+    --light: #F1F8E9;
+    --dark: #2E7D32;
+    --gray: #757575;
+    --light-gray: #f5f5f5;
+}
+/* 头部样式 */
+header {
+    position: fixed;
+    color: black;
+    padding: 1rem 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    /* background: rgba(255, 255, 255, 0.1); */
+    background-color: --gray;
+    backdrop-filter: blur(10px);
+}
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    height: 80px;
+    width: 100px;
+    margin-left: 5%;
+    background:url(../image/港城豆之福LOGO源文件.png) no-repeat;
+    background-size: contain;
+}
+.header-content nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+    font-weight: bold;
+}
+.header-content nav ul li {
+    font-size: 1.5rem;
+    padding: 0.5rem 1rem;
+    
+}
+.header-content nav ul li a {
+    color: black;
+    transition: all 0.3s ease;
+    padding: 0.5rem 1rem;
+}
+
+.header-content nav ul li a:hover {
+    color: blue;
+    background: rgba(236, 240, 241, 0.1);
+    border-radius: 5px;
+    transform: scale(1.2);
+    
+}
+.icon-content {
+    display: flex;
+    text-decoration: none;
+    margin-right: 5%;
+    gap: 1.5rem;
+}
+.tel {
+    display: flex;
+    gap:1rem;
+}
+.tel_icon{
+    width: 40px;
+    height: 40px;
+    background: url(../image/icon_tele.png) no-repeat;
+    background-size: contain;
+}
+.tel_num {
+    font-size: 1.3rem;
+    line-height: 2.5rem;
+    font-weight: bolder;
+}
+.business ul {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+}
+
+.page-container {
+    z-index: 1;
+}
+
+/* Introuction */
+section {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+#IntroductionCenter{
+    background: url(../image/citybackground.png) no-repeat;
+    background-size: cover;
+}
+.IntroductionLayout {
+    margin: 10% 10% 0%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 80px;
+}
+.IntroductionBox {
+    flex: 1;
+    text-align: left;
+}
+h1 {
+    line-height: 1;
+    font-size: 46px;
+    font-weight: 700;
+    color: rgb(51, 51, 51);
+    font-family: Bold;
+    overflow: hidden;
+}
+.logo2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    background: url(../image/港城豆之福LOGO源文件.png) no-repeat;
+    background-size: contain;
+}
+.slogan{
+    line-height: 1.5;
+    font-size: 30px;
+    color: rgba(29, 29, 29, 1);
+    margin-top: 15px;
+}
+.line{
+    border-top-color: rgba(216, 0, 11, 1);
+    border-top-width: 4px;
+    border-top-style: solid;
+    min-width: 0px;
+    max-width: 60px;
+    margin-left: 0px;
+    margin-right: auto;
+    margin-top: 20px;
+}
+.sloganexplain{
+    font-size:20px;
+    caret-color: rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
+    font-family: 微软雅黑;
+    line-height: 1.8;
+}
+.InfoLayout {
+    display: flex;
+    /* margin: 30px; */
+}
+.InfoBox {
+    flex: 1;
+    flex-direction: row;
+    gap: 5px;
+    padding: 30px;
+}
+.InfoUp span {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #E60012;
+    word-break: break-all;
+}
+.InfoUp span:last-child {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #E60012;
+}
+.InfoDown {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #999999;
+    line-height: 2rem;
+}
+
+
+.title{
+    color: #5000FF;
+    font-weight: bold;
+    font-size: 22px;
+    line-height: 20px;
+    margin-top: 40px;
+}
+
+/* Product */
+#ProductCenter {
+    background: url(../image/豆制品背景图.jpg) no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+.ProductLayout {
+    margin: 10%;
+
+}
+.ProductBox {
+    display: grid;
+    gap: 90px 30px;
+    margin-top: 5%;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-auto-rows: minmax(100px, auto);
+}
+.box {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    cursor: pointer;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+}
+.box:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.15);
+}
+.btn {
+    display: inline-block;
+    padding: 10px 50px;
+    background: linear-gradient(45deg, #ff8a00, #e52e71);
+    color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(229, 46, 113, 0.4);
+}
+.img_container{
+    width: 80%;
+    height: 200px;
+    overflow: hidden;
+
+}
+.img_container img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+.box:hover .img-container img {
+    transform: scale(1.05);
+}
+
+/* Contact */
+#JoinCenter{
+    background: url('../image/合作.jpg') no-repeat;
+    background-size: cover;
+}
+.ContactLayout{
+    display: flex;
+    padding-top: 5%;
+}
+.ContactBox{
+    flex: 1;
+    margin: 40px 120px 20px 120px;
+    color:whitesmoke;
+    /* color: black; */
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+}
+.ContactBox h2 {
+    margin: 10px;
+}
+.ContactBox p {
+    margin: 10px;
+}
+.Sales {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0px 20px;
+    overflow: hidden;
+}
+
+.form-container {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.form-header {
+    background: linear-gradient(135deg, #3498db, #1a5276);
+    padding: 1px;
+    text-align: center;
+    color: white;
+}
+
+.form-header h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0px;
+}
+
+.form-body {
+    padding: 10px;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.required::after {
+    content: " *";
+    color: #e74c3c;
+}
+
+.input-container {
+    position: relative;
+}
+
+input, textarea {
+    width: 80%;
+    padding: 8px 15px 8px 50px;
+    border: 2px solid #e1e5eb;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+        
+input:focus, textarea:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+    outline: none;
+}
+textarea {
+    min-height: 70px;
+    resize: vertical;
+    padding-left: 50px;
+}
+
+.input-icon {
+    position: absolute;
+    left: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #7f8c8d;
+    font-size: 1.2rem;
+}
+
+.submit-btn {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 5px rgba(46, 204, 113, 0.3);
+}
+.submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(46, 204, 113, 0.4);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.form-footer {
+    text-align: center;
+    padding: 20px;
+    background: #f8f9fa;
+    border-top: 1px solid #e1e5eb;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+.success-message {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.5s ease;
+    z-index: 10;
+}
+
+.success-message.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.success-icon {
+    font-size: 5rem;
+    color: #2ecc71;
+    margin-bottom: 20px;
+    animation: bounce 1s ease;
+}
+.success-message h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #27ae60;
+}
+
+.success-message p {
+    font-size: 1.1rem;
+    max-width: 500px;
+    text-align: center;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.reset-btn {
+    padding: 10px 30px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
+    background: #2980b9;
+}
+.error-message {
+    color: #e74c3c;
+    font-size: 0.7rem;
+    margin-top: 8px;
+    display: none;
+}
+        
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-30px);}
+    60% {transform: translateY(-15px);}
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+    
+    .form-body {
+        padding: 20px;
+    }
+
+    input, textarea {
+        padding: 12px 12px 12px 45px;
+    }
+}
+
+.ContactInfo {
+    background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    color: #000;
+    margin-left: 5%;
+    margin-right: 5%;
+    padding-top: 4%;
+    border-radius: 10px;
+}
+
+.Ways{
+    text-align: left;
+    margin: 20px 40px;
+    border-bottom: #0068B6 solid 1px;
+}
+.location{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin: 20px 40px;
+    flex: 1;
+
+}
+.location_group{
+    margin-bottom: 20px;
+}
+
+/* 页脚 */
+footer {
+    background-color: var(--dark);
+    color: white;
+    padding: 0.5rem 0 0.5rem;
+    text-align: left;
+}
+.container {
+    width: 90%;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10rem;
+}
+.footer-column h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+.footer-column h3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 2px;
+    background-color: var(--secondary);
+}
+.footer-column ul {
+    list-style: none;
+    padding-left: 10px;
+}
+.footer-column ul li {
+    margin-bottom: 0.8rem;
+}
+.footer-column a {
+    color: #e0e0e0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.footer-column a:hover {
+    color: var(--secondary);
+}
+.copyright {
+    text-align: center;
+    /* margin-top: 1rem;
+    padding-top: 1rem; */
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+}
